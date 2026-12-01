@@ -95,7 +95,8 @@ namespace projectWildlands
         Random rng = new Random();
 
 
-        //Game on Value
+        //Game Values
+        int captureOrb = 10;
         bool keepPlaying = true;
         while (keepPlaying)
         {
@@ -124,7 +125,10 @@ namespace projectWildlands
               var encounteredCreature = creatures[randomCreature];
               System.Console.WriteLine($"A wild {encounteredCreature.Name} has appeared!");
               System.Console.WriteLine("===== CREATURE DISCOVERED =====\n");
+
               System.Console.WriteLine($"Name: {encounteredCreature.Name}\nType: {encounteredCreature.Type}\nLevel: {encounteredCreature.Level}\nCapture Difficulty: {encounteredCreature.CaptureDifficulty}\nDescription: {encounteredCreature.Description}");
+
+              System.Console.WriteLine("Capture Orbs Remaining: " + captureOrb);
               break;
             case "2":
               System.Console.WriteLine("Opening your research journal...");
