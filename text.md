@@ -299,3 +299,145 @@ Enter your choice: \_
 
 Success condition: Your program stores at least three creatures in a List<Creature>, randomly selects one when the player explores, and displays only that creature's attributes. The player must be able to explore repeatedly and encounter different creatures without crashing or leaving the main menu system.
 Extra credit: Add at least two more original creatures to your collection, bringing the total to five. Display the total number of available creature species somewhere in the game. As an additional experiment, use a foreach loop to display the names of all creatures in your collection in a separate testing section, then remove or disable that testing output once the encounter system works.
+
+Objective: Expand Project Wildlands by introducing your first interactive creature-capture system. After encountering a wild creature, the player should be able to attempt a capture using a limited supply of Capture Orbs. Each capture attempt should have a chance of succeeding or failing based on the creature's capture difficulty.
+
+Your program should:
+
+1. Keep your existing Creature class, creature collection, and randomized encounter system from Challenge 04.
+2. Create an integer variable to track the player's available Capture Orbs.
+3. Give the player 10 Capture Orbs when starting their adventure.
+4. After generating a wild encounter, display the selected creature's information and the player's remaining Capture Orbs.
+5. Ask the player whether they want to attempt a capture:
+   - [Y] Attempt Capture
+   - [N] Leave Creature
+6. Validate the player's input so that only Y or N is accepted.
+7. If the player selects N, display a message indicating the creature escaped and return to the main menu without consuming an orb.
+8. If the player selects Y, check whether the player has at least one Capture Orb remaining.
+9. If Capture Orbs are available, subtract one orb and generate a random number to determine whether the capture succeeds or fails.
+10. Use the creature's CaptureDifficulty attribute to influence the capture outcome. A creature with a lower difficulty should be easier to capture than one with a higher difficulty.
+11. Display a different message depending on the result:
+    - Success: The creature has been successfully captured!
+    - Failure: The creature broke free and escaped!
+12. Display the player's updated Capture Orb count after each attempted capture.
+13. If the player has no Capture Orbs remaining, display a warning and prevent additional capture attempts.
+14. Return the player to the main menu after the capture attempt or after choosing to leave.
+15. Allow the player to continue exploring and encountering creatures even after running out of Capture Orbs.
+    Concepts to practice: Random, Random.Next(), integer variables, arithmetic operators, comparison operators, logical operators, if/else, while and do...while loops, string methods, and object attribute access.
+
+Concepts you're allowed to use:
+
+- Classes and objects: Continue using your existing Creature class and its attributes.
+- Generic lists: Continue using List<Creature> for your collection of available wild creatures.
+- Random numbers: Use your existing Random object to determine encounter selection and capture outcomes.
+- Integer variables: Track the player's remaining Capture Orbs and capture rolls.
+- Arithmetic operators: Use subtraction to decrease the player's supply of Capture Orbs.
+- Comparison operators: Compare capture rolls with creature difficulty and check resource availability.
+- Conditional statements: Use if/else to determine whether captures succeed or fail.
+- Logical operators: Use &&, ||, and ! where appropriate for input validation and game decisions.
+- Loops: Use while or do...while to validate capture selections.
+- String methods: Use Trim() and ToUpperInvariant() to process player input.
+- Object references: Access the currently encountered creature's attributes without generating another encounter.
+- Console input/output: Display capture prompts, results, and remaining resources.
+  You do not need inheritance, interfaces, LINQ, dictionaries, databases, advanced OOP techniques, or additional classes for this challenge.
+
+Example behavior
+=== PROJECT WILDLANDS ===
+
+Welcome, Explorer Alex!
+
+Capture Orbs: 10
+
+===== MAIN MENU =====
+
+[1] Explore Wilderness
+[2] Research Journal
+[3] Inventory
+[4] Exit Game
+
+Enter your choice: 1
+
+You venture into the wilderness...
+
+Searching for wild creatures...
+
+!!! WILD ENCOUNTER !!!
+
+A wild Emberfox has appeared!
+
+===== CREATURE DISCOVERED =====
+
+Name: Emberfox
+Type: Fire
+Level: 5
+Capture Difficulty: 3/10
+Description: The fiery fox creature.
+
+Capture Orbs Remaining: 10
+
+Would you like to attempt a capture?
+[Y] Attempt Capture
+[N] Leave Creature
+
+Your selection: Y
+
+Throwing Capture Orb...
+
+SUCCESS! Emberfox has been captured!
+
+Capture Orbs Remaining: 9
+
+Returning to main menu...
+
+===== MAIN MENU =====
+
+[1] Explore Wilderness
+[2] Research Journal
+[3] Inventory
+[4] Exit Game
+
+Enter your choice: 1
+
+You venture into the wilderness...
+
+Searching for wild creatures...
+
+!!! WILD ENCOUNTER !!!
+
+A wild Aquafin has appeared!
+
+===== CREATURE DISCOVERED =====
+
+Name: Aquafin
+Type: Water
+Level: 7
+Capture Difficulty: 5/10
+Description: The transparent fin creature.
+
+Capture Orbs Remaining: 9
+
+Would you like to attempt a capture?
+[Y] Attempt Capture
+[N] Leave Creature
+
+Your selection: Y
+
+Throwing Capture Orb...
+
+Oh no! Aquafin broke free and escaped!
+
+Capture Orbs Remaining: 8
+
+Returning to main menu...
+
+===== MAIN MENU =====
+
+[1] Explore Wilderness
+[2] Research Journal
+[3] Inventory
+[4] Exit Game
+
+Enter your choice: \_
+
+This example illustrates one possible sequence. Capture outcomes should vary randomly.Success condition: The player begins with 10 Capture Orbs, encounters randomly selected creatures, and can choose whether to attempt a capture. Each valid capture attempt consumes exactly one orb and has a chance of succeeding or failing based on the creature's difficulty. The player must never have a negative orb count, invalid input must not crash the application, and the existing main menu must continue functioning.
+Extra credit: Track the player's total successful captures using an integer variable and display the count after each successful capture. Update the Inventory menu to show remaining Capture Orbs and total successful captures. As an additional challenge, design a simple reward system that grants the player 3 additional Capture Orbs after every 3 successful captures.
