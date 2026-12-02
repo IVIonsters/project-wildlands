@@ -146,8 +146,16 @@ namespace projectWildlands
                                 }
                                 captureChoice = capturePrompt.Trim().ToUpperInvariant();
                             } while (captureChoice != "Y" && captureChoice != "N");
+                            if (captureChoice == "Y")
+                            {
+                                System.Console.WriteLine("Your Capture Choice: " + captureChoice);
+                                System.Console.WriteLine("Throwing capture orb....");
+                            }
+                            else if (captureChoice == "N")
+                            {
+                                System.Console.WriteLine("Returning to main menu...");
+                            }
 
-                            System.Console.WriteLine("Your Capture Choice: " + captureChoice);
                             break;
                         case "2":
                             System.Console.WriteLine("Opening your research journal...");
