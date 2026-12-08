@@ -149,10 +149,23 @@ namespace projectWildlands
                             if (captureChoice == "Y")
                             {
                                 System.Console.WriteLine("Your Capture Choice: " + captureChoice);
-                                System.Console.WriteLine("Throwing capture orb....");
+                                if (captureOrb > 0)
+                                {
+                                    System.Console.WriteLine("Capture orb's available.");
+                                    System.Console.WriteLine("Throwing capture orb....");
+                                    captureOrb = captureOrb - 1;
+                                    System.Console.WriteLine("Remaining Orb Count: " + captureOrb);
+                                }
+                                else
+                                {
+                                    System.Console.WriteLine(
+                                        "No captures orb's are left.. returning to menu"
+                                    );
+                                }
                             }
                             else if (captureChoice == "N")
                             {
+                                System.Console.WriteLine("Creature escaped successfully...");
                                 System.Console.WriteLine("Returning to main menu...");
                             }
 
