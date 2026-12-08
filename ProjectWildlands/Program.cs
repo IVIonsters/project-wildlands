@@ -159,13 +159,13 @@ namespace projectWildlands
                                     if (captureRoll >= encounteredCreature.CaptureDifficulty)
                                     {
                                         System.Console.WriteLine(
-                                            "The creature has been successfully captured!"
+                                            $"The {encounteredCreature.Name} has been successfully captured!"
                                         );
                                     }
                                     else
                                     {
                                         System.Console.WriteLine(
-                                            "The creature broke free and escaped..."
+                                            $"The {encounteredCreature.Name} broke free and escaped..."
                                         );
                                     }
                                 }
