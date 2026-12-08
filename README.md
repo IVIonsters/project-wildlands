@@ -21,9 +21,9 @@ The focus is on building a finished project one small milestone at a time—not 
 
 ## Current status
 
-The project is a playable console prototype. It displays the title, asks for a non-empty explorer name, validates the explorer's Y/N readiness choice, and shows a repeating main menu when the explorer is ready. The Explore Wilderness option randomly selects and displays one of five creatures, including its type, level, capture difficulty, and description. Each exploration can generate another encounter, and the menu continues until the player exits. The Research Journal and Inventory options still show placeholder messages. Invalid menu choices are reported without ending the program, and surrounding whitespace is ignored.
+The project is a playable console prototype. It displays the title, asks for a non-empty explorer name, validates the explorer's Y/N readiness choice, and shows a repeating main menu when the explorer is ready. The Explore Wilderness option randomly selects and displays one of five creatures, including its type, level, capture difficulty, and description. Players start with 10 Capture Orbs and can choose whether to attempt a capture. Validated capture attempts consume one orb and use a random roll influenced by the creature's capture difficulty to determine success or failure. Players can keep exploring after running out of orbs, and the menu continues until they exit. The Research Journal and Inventory options still show placeholder messages. Invalid menu and capture choices are reported without ending the program, and surrounding whitespace is ignored.
 
-The creature collection and random encounter system are implemented. Capture mechanics, a functional research journal and inventory, player progression, and saving progress remain future work.
+The creature collection, random encounter system, and basic capture mechanics are implemented. A functional research journal and inventory, additional player progression, and saving progress remain future work.
 
 ## Technologies Used
 
@@ -62,14 +62,14 @@ These are milestones for one evolving application, not separate projects.
 2. **Main menu** — Add a loop and choices for exploring, viewing the journal or inventory, and exiting. **Complete with placeholder responses.**
 3. **First creature** — Represent creatures with a class and basic data. **Complete.**
 4. **Wild encounters** — Store creatures in a collection and use randomness to generate encounters. **Complete with five creatures.**
-5. **Capture system** — Add a basic capture decision and outcome. **Next challenge.**
+5. **Capture system** — Let the player attempt to capture wild creatures using limited orbs and a difficulty-based random outcome. **Complete.**
 6. **Research journal** — Record and display discovered creatures.
 7. **Player resources and progression** — Track resources and simple progress.
 8. **Save research** — Persist progress to files.
 
 ### Next challenge
 
-The next roadmap milestone is the **Capture System**: let the player respond to a wild encounter and determine whether they capture the creature.
+The next roadmap milestone is the **Research Journal**: record and display creatures the player has discovered or captured.
 
 ## Possible release milestones
 
