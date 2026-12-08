@@ -145,6 +145,10 @@ namespace projectWildlands
                                     return;
                                 }
                                 captureChoice = capturePrompt.Trim().ToUpperInvariant();
+                                if (captureChoice != "Y" && captureChoice != "N")
+                                {
+                                    System.Console.WriteLine("Invalid input. Please enter Y or N.");
+                                }
                             } while (captureChoice != "Y" && captureChoice != "N");
                             if (captureChoice == "Y")
                             {
