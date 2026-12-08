@@ -160,7 +160,7 @@ namespace projectWildlands
                                     System.Console.WriteLine("Remaining Orb Count: " + captureOrb);
                                     System.Console.WriteLine("Throwing capture orb....");
                                     int captureRoll = rng.Next(1, 11);
-                                    if (captureRoll >= encounteredCreature.CaptureDifficulty)
+                                    if (captureRoll > encounteredCreature.CaptureDifficulty)
                                     {
                                         System.Console.WriteLine(
                                             $"The {encounteredCreature.Name} has been successfully captured!"
