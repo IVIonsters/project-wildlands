@@ -152,9 +152,22 @@ namespace projectWildlands
                                 if (captureOrb > 0)
                                 {
                                     System.Console.WriteLine("Capture orb's available.");
-                                    System.Console.WriteLine("Throwing capture orb....");
                                     captureOrb = captureOrb - 1;
                                     System.Console.WriteLine("Remaining Orb Count: " + captureOrb);
+                                    System.Console.WriteLine("Throwing capture orb....");
+                                    int captureRoll = rng.Next(1, 11);
+                                    if (captureRoll >= encounteredCreature.CaptureDifficulty)
+                                    {
+                                        System.Console.WriteLine(
+                                            "The creature has been successfully captured!"
+                                        );
+                                    }
+                                    else
+                                    {
+                                        System.Console.WriteLine(
+                                            "The creature broke free and escaped..."
+                                        );
+                                    }
                                 }
                                 else
                                 {
